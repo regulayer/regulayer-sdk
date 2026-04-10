@@ -1,0 +1,5 @@
+httpx<1.0.0,>=0.24.0
+
+[dev]
+pytest>=7.0
+pytest-httpx>=0.21
